@@ -1,0 +1,48 @@
+[
+  {
+    "date": "2025-11-19T16:23:22.142Z",
+    "groupImage": "uploads\\group\\1763569392833-group (8).jpg",
+    "present": [
+      "4MW23CS032",
+      "4MW23CS021",
+      "4MW23CS058",
+      "4MW23CS054"
+    ],
+    "absent": []
+  },
+  {
+    "date": "2025-11-19T16:23:56.614Z",
+    "groupImage": "uploads\\group\\1763569428889-group (13).jpg",
+    "present": [
+      "4MW23CS032",
+      "4MW23CS021",
+      "4MW23CS054"
+    ],
+    "absent": [
+      "4MW23CS058"
+    ]
+  },
+  {
+    "date": "2025-11-19T17:00:31.998Z",
+    "groupImage": "uploads\\group\\1763571624137-group (2).jpg",
+    "present": [
+      "4MW23CS032",
+      "4MW23CS058",
+      "4MW23CS021",
+      "4MW23CS054"
+    ],
+    "absent": []
+  },
+  {
+    "date": "2025-11-19T17:00:50.780Z",
+    "groupImage": "uploads\\group\\1763571644454-group (14).jpg",
+    "present": [
+      "4MW23CS058",
+      "4MW23CS021",
+      "4MW23CS054"
+    ],
+    "absent": [
+      "4MW23CS032"
+    ]
+  }
+]

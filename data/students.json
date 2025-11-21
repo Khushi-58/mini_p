@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1763471082119,
+    "name": "Avril Fiona",
+    "usn": "4MW23CS021",
+    "department": "CSE",
+    "year": "3",
+    "email": "avril.23cs021@sode-edu.in",
+    "images": [
+      "1763474648122-avril (2).jpeg",
+      "1763474648131-avril (4).jpeg",
+      "1763474648134-avril (8).jpeg",
+      "1763474648140-avril (18).jpg",
+      "1763474648148-avril (19).jpg"
+    ]
+  },
+  {
+    "id": 1763471757754,
+    "name": "Dashamee",
+    "usn": "4MW23CS032",
+    "department": "CSE",
+    "year": "3",
+    "email": "dashamee.23cs021@sode-edu.in",
+    "images": [
+      "1763474888206-dashamee (4).jpeg",
+      "1763474888209-dashamee (22).jpg",
+      "1763474888221-dashamee (23).jpg",
+      "1763474888224-dashamee (27).jpg",
+      "1763474888243-dashamee (25).jpg"
+    ]
+  },
+  {
+    "id": 1763471767501,
+    "name": "Khushi",
+    "usn": "4MW23CS058",
+    "department": "CSE",
+    "year": "3",
+    "email": "khushi.23cs058@sode-edu.in",
+    "images": [
+      "1763474964310-khushi (23).jpg",
+      "1763474964321-khushi (24).jpg",
+      "1763474964329-khushi (22).jpg",
+      "1763474964341-khushu (18).jpeg",
+      "1763474964342-khushu (13).jpeg"
+    ]
+  },
+  {
+    "id": 1763471873657,
+    "name": "Kamath Mayur",
+    "usn": "4MW23CS054",
+    "department": "CSE",
+    "year": "3",
+    "email": "kamath.23cs054@sode-edu.in",
+    "images": [
+      "1763475029189-mayur (5).jpeg",
+      "1763475029190-mayur (2).jpeg",
+      "1763475029190-mayur (18).jpg",
+      "1763475029193-mayur (21).jpg",
+      "1763475029196-mayur (12).jpeg"
+    ]
+  },
+  {
+    "id": 1763701753884,
+    "name": "Joshua",
+    "usn": "4MW23CS017",
+    "department": "CSE",
+    "year": "4",
+    "email": "joshua@gmail.com",
+    "images": [
+      "1763701753872-joshua (1).jpeg",
+      "1763701753878-joshua (5).jpg"
+    ]
+  }
+]
